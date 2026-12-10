@@ -1,11 +1,18 @@
 # Site settings
 title: 0xabe.io
-description: >
-  Yet another security enthusiast's blog
+description: Breaking things to understand them
+author: "0xabe"
+avatar: /apple-touch-icon-180x180.png
 baseurl: ""
 url: "https://0xabe.io"
 twitter_username: 0xabe_io
 github_username:  0xabe-io
+
+# Icons shown in the footer (reverie theme)
+footer-links:
+  github: 0xabe-io
+  twitter: 0xabe_io
+  rss: rss
 
 # Build settings
 markdown: kramdown
@@ -20,6 +27,11 @@ plugins:
   - jekyll-feed
   - jemoji
   - jekyll-sitemap
+  - jekyll-seo-tag
+  - jekyll-paginate
+
+paginate: 10
+paginate_path: /page:num/
 
 exclude:
   - Gemfile
